@@ -30,5 +30,5 @@ echo "${WGCF_SHA256}  ${TMP}/wgcf" | sha256sum -c -
 install -m 755 "$TMP/wgcf" "$BIN/wgcf"
 
 echo "==> installed"
-"$BIN/sing-box" version | head -n 3
-"$BIN/wgcf" --version
+"$BIN/sing-box" version | head -n 2
+"$BIN/wgcf" --help | head -n 2
