@@ -1,0 +1,6 @@
+bin/
+tmp/
+__pycache__/
+*.pyc
+wgcf-account.toml
+wgcf-profile.conf
