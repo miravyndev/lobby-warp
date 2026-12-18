@@ -8,7 +8,7 @@ BIN="$ROOT/bin"
 mkdir -p "$BIN"
 
 SING_BOX_VERSION="1.14.10"
-SING_BOX_SHA256="735c69efe07748af75f29ab5cb6e75b233980cc8591cb8439b037e2d1d100ef"
+SING_BOX_SHA256="735c69efe07748af75f29ab5cb6c75b233980cc8591cb8439b037e2d1d1d00ef"
 SING_BOX_URL="https://github.com/SagerNet/sing-box/releases/download/v${SING_BOX_VERSION}/sing-box-${SING_BOX_VERSION}-linux-amd64.tar.gz"
 
 WGCF_VERSION="2.3.1"
