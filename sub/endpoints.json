@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-18T09:51:42Z",
+  "brand": "The Lobby | لابی",
+  "endpoints": [
+    {
+      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.1",
+      "cc": "US",
+      "country": "United States",
+      "city": "Dulles",
+      "colo": "IAD",
+      "ip": "188.114.96.1",
+      "port": 2408,
+      "latency_ms": 442,
+      "exit_ip": "104.28.210.135",
+      "warp": "on"
+    }
+  ]
+}
