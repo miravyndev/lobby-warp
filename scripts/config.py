@@ -32,10 +32,12 @@ GENERAL_SAMPLES = 48
 TRACE_WORKERS = 24
 TRACE_TIMEOUT = 4
 TUNNEL_WORKERS = 6
-MAX_PER_COLO_TEST = 2
+# A scan run from one country usually reaches a single colo, so per-colo caps
+# are set high enough that such a scan still fills the published list.
+MAX_PER_COLO_TEST = 10
 MAX_TESTED = 18
 MAX_PUBLISHED = 12
-MAX_PER_COLO_PUBLISHED = 3
+MAX_PER_COLO_PUBLISHED = 12
 TUNNEL_PROBE_TIMEOUT = 8
 
 # The Iranian streaming variant routes these domains outside the tunnel
