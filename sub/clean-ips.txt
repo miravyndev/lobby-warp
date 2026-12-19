@@ -1,22 +1,13 @@
 # The Lobby | لابی — clean Cloudflare edge IPs seen by this scan.
 # These answered TLS (SNI cloudflare.com) and /cdn-cgi/trace.
 # Format: ip:2408  # flag CC city colo tls latency
-104.25.97.161:2408  # 🇺🇸 US Dulles IAD TLSv1.3 24ms
-103.31.4.181:2408  # 🇺🇸 US Dulles IAD TLSv1.3 26ms
-188.114.96.1:2408  # 🇺🇸 US Dulles IAD TLSv1.3 27ms
-104.19.126.126:2408  # 🇺🇸 US Dulles IAD TLSv1.3 27ms
-104.25.39.172:2408  # 🇺🇸 US Dulles IAD TLSv1.3 30ms
-173.245.49.132:2408  # 🇺🇸 US Dulles IAD TLSv1.3 32ms
-188.114.97.152:2408  # 🇺🇸 US Newark EWR TLSv1.3 45ms
-188.114.97.192:2408  # 🇺🇸 US Newark EWR TLSv1.3 49ms
-188.114.99.239:2408  # 🇺🇸 US Newark EWR TLSv1.3 49ms
-188.114.96.234:2408  # 🇺🇸 US Newark EWR TLSv1.3 51ms
-188.114.98.112:2408  # 🇺🇸 US Newark EWR TLSv1.3 51ms
-188.114.97.171:2408  # 🇺🇸 US Newark EWR TLSv1.3 52ms
-188.114.97.233:2408  # 🇺🇸 US Atlanta ATL TLSv1.3 80ms
-188.114.99.61:2408  # 🇺🇸 US Dallas-Fort Worth DFW TLSv1.3 110ms
-188.114.98.207:2408  # 🇺🇸 US Dallas-Fort Worth DFW TLSv1.3 115ms
-188.114.99.185:2408  # 🇺🇸 US Dallas-Fort Worth DFW TLSv1.3 116ms
-188.114.98.218:2408  # 🇺🇸 US Dallas-Fort Worth DFW TLSv1.3 117ms
-188.114.98.47:2408  # 🇺🇸 US Dallas-Fort Worth DFW TLSv1.3 118ms
-188.114.98.28:2408  # 🇺🇸 US Dallas-Fort Worth DFW TLSv1.3 119ms
+188.114.96.1:2408  # 🇺🇸 US Minneapolis MSP TLSv1.3 25ms
+172.64.35.250:2408  # 🇺🇸 US Minneapolis MSP TLSv1.3 25ms
+104.24.157.135:2408  # 🇺🇸 US Minneapolis MSP TLSv1.3 26ms
+162.159.232.104:2408  # 🇺🇸 US Minneapolis MSP TLSv1.3 28ms
+190.93.246.250:2408  # 🇺🇸 US Minneapolis MSP TLSv1.3 30ms
+173.245.59.219:2408  # 🇺🇸 US Minneapolis MSP TLSv1.3 31ms
+103.31.4.98:2408  # 🇺🇸 US Chicago ORD TLSv1.3 36ms
+103.31.4.41:2408  # 🇺🇸 US Chicago ORD TLSv1.3 36ms
+103.31.4.192:2408  # 🇺🇸 US Chicago ORD TLSv1.3 39ms
+198.41.214.160:2408  # 🇺🇸 US Dallas-Fort Worth DFW TLSv1.3 51ms

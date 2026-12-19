@@ -1,166 +1,93 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T20:34:39Z",
-  "generated_at_tehran": "2026-12-19 00:04",
+  "generated_at": "2026-12-19T00:29:57Z",
+  "generated_at_tehran": "2026-12-19 03:59",
   "runner": {
-    "ip": "172.210.150.249",
-    "colo": "IAD",
+    "ip": "20.83.54.123",
+    "colo": "MSP",
     "country": "US"
   },
   "scan": {
-    "candidates": 246,
-    "tls_ok": 182,
+    "candidates": 247,
+    "tls_ok": 185,
     "colos": [
-      "ATL",
       "DFW",
-      "EWR",
-      "IAD"
+      "MSP",
+      "ORD"
     ]
   },
   "verify": {
-    "tested": 18,
-    "alive": 11
+    "tested": 14,
+    "alive": 5
   },
   "pages_url": "https://miravyndev.github.io/lobby-warp/",
   "repo": "https://github.com/miravyndev/lobby-warp",
   "limits_note": "Cloudflare WARP is anycast: the exit is the Cloudflare data center nearest to the machine that runs this workflow. GitHub's hosted runners are in the United States, so today's exits are US colos; every label comes from the colo the probe really reached. Run the workflow from a runner in another country to publish that country. Cloudflare has no edge in Iran, so the Iran variant routes Iranian streaming domains direct instead of through an Iranian exit.",
-  "duration_s": 32.1,
+  "duration_s": 32.3,
   "published": {
-    "count": 11,
+    "count": 5,
     "countries": {
-      "US": 11
+      "US": 5
     },
     "endpoints": [
       {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.98.112",
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.97.184",
         "cc": "US",
         "country": "United States",
-        "city": "Dulles",
-        "colo": "IAD",
-        "ip": "188.114.98.112",
-        "port": 2408,
-        "latency_ms": 19,
-        "exit_ip": "104.28.242.136",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.99.27",
-        "cc": "US",
-        "country": "United States",
-        "city": "Dulles",
-        "colo": "IAD",
-        "ip": "188.114.99.27",
+        "city": "Minneapolis",
+        "colo": "MSP",
+        "ip": "188.114.97.184",
         "port": 2408,
         "latency_ms": 20,
-        "exit_ip": "104.28.210.135",
+        "exit_ip": "104.28.248.161",
         "warp": "on"
       },
       {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.234",
+        "name": "The Lobby | لابی | 🇺🇸 US | 162.159.195.171",
         "cc": "US",
         "country": "United States",
-        "city": "Dulles",
-        "colo": "IAD",
-        "ip": "188.114.96.234",
+        "city": "Minneapolis",
+        "colo": "MSP",
+        "ip": "162.159.195.171",
         "port": 2408,
-        "latency_ms": 22,
-        "exit_ip": "104.28.210.139",
+        "latency_ms": 27,
+        "exit_ip": "104.28.248.161",
         "warp": "on"
       },
       {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.17",
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.97.1",
         "cc": "US",
         "country": "United States",
-        "city": "Dulles",
-        "colo": "IAD",
-        "ip": "188.114.96.17",
+        "city": "Minneapolis",
+        "colo": "MSP",
+        "ip": "188.114.97.1",
         "port": 2408,
-        "latency_ms": 26,
-        "exit_ip": "104.28.210.135",
+        "latency_ms": 30,
+        "exit_ip": "104.28.216.161",
         "warp": "on"
       },
       {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.99.239",
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.99.40",
         "cc": "US",
         "country": "United States",
-        "city": "Dulles",
-        "colo": "IAD",
-        "ip": "188.114.99.239",
+        "city": "Minneapolis",
+        "colo": "MSP",
+        "ip": "188.114.99.40",
         "port": 2408,
-        "latency_ms": 33,
-        "exit_ip": "104.28.242.136",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.97.171",
-        "cc": "US",
-        "country": "United States",
-        "city": "Dulles",
-        "colo": "IAD",
-        "ip": "188.114.97.171",
-        "port": 2408,
-        "latency_ms": 33,
-        "exit_ip": "104.28.242.135",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.97.192",
-        "cc": "US",
-        "country": "United States",
-        "city": "Dulles",
-        "colo": "IAD",
-        "ip": "188.114.97.192",
-        "port": 2408,
-        "latency_ms": 36,
-        "exit_ip": "104.28.242.136",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.98.67",
-        "cc": "US",
-        "country": "United States",
-        "city": "Dulles",
-        "colo": "IAD",
-        "ip": "188.114.98.67",
-        "port": 2408,
-        "latency_ms": 50,
-        "exit_ip": "104.28.242.137",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.98.46",
-        "cc": "US",
-        "country": "United States",
-        "city": "Dulles",
-        "colo": "IAD",
-        "ip": "188.114.98.46",
-        "port": 2408,
-        "latency_ms": 66,
-        "exit_ip": "104.28.242.138",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.97.152",
-        "cc": "US",
-        "country": "United States",
-        "city": "Dulles",
-        "colo": "IAD",
-        "ip": "188.114.97.152",
-        "port": 2408,
-        "latency_ms": 86,
-        "exit_ip": "104.28.210.135",
+        "latency_ms": 42,
+        "exit_ip": "104.28.248.161",
         "warp": "on"
       },
       {
         "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.1",
         "cc": "US",
         "country": "United States",
-        "city": "Dulles",
-        "colo": "IAD",
+        "city": "Minneapolis",
+        "colo": "MSP",
         "ip": "188.114.96.1",
         "port": 2408,
-        "latency_ms": 465,
-        "exit_ip": "104.28.242.137",
+        "latency_ms": 671,
+        "exit_ip": "104.28.248.161",
         "warp": "on"
       }
     ]
@@ -169,12 +96,8 @@
     "registered": true,
     "status": "on",
     "exit_ips": [
-      "104.28.210.135",
-      "104.28.210.139",
-      "104.28.242.135",
-      "104.28.242.136",
-      "104.28.242.137",
-      "104.28.242.138"
+      "104.28.216.161",
+      "104.28.248.161"
     ]
   },
   "variants": [
