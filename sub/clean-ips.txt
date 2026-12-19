@@ -1,13 +1,9 @@
 # The Lobby | لابی — clean Cloudflare edge IPs seen by this scan.
 # These answered TLS (SNI cloudflare.com) and /cdn-cgi/trace.
 # Format: ip:2408  # flag CC city colo tls latency
-188.114.96.1:2408  # 🇺🇸 US Minneapolis MSP TLSv1.3 25ms
-172.64.35.250:2408  # 🇺🇸 US Minneapolis MSP TLSv1.3 25ms
-104.24.157.135:2408  # 🇺🇸 US Minneapolis MSP TLSv1.3 26ms
-162.159.232.104:2408  # 🇺🇸 US Minneapolis MSP TLSv1.3 28ms
-190.93.246.250:2408  # 🇺🇸 US Minneapolis MSP TLSv1.3 30ms
-173.245.59.219:2408  # 🇺🇸 US Minneapolis MSP TLSv1.3 31ms
-103.31.4.98:2408  # 🇺🇸 US Chicago ORD TLSv1.3 36ms
-103.31.4.41:2408  # 🇺🇸 US Chicago ORD TLSv1.3 36ms
-103.31.4.192:2408  # 🇺🇸 US Chicago ORD TLSv1.3 39ms
-198.41.214.160:2408  # 🇺🇸 US Dallas-Fort Worth DFW TLSv1.3 51ms
+108.162.195.168:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 33ms
+104.16.111.43:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 35ms
+104.27.73.144:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 36ms
+188.114.99.131:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 36ms
+104.24.79.229:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 38ms
+188.114.96.1:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 39ms
