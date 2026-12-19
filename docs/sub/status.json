@@ -1,79 +1,68 @@
 {
   "ok": true,
-  "generated_at": "2026-12-19T06:12:28Z",
-  "generated_at_tehran": "2026-12-19 09:42",
+  "generated_at": "2026-12-19T12:06:45Z",
+  "generated_at_tehran": "2026-12-19 15:36",
   "runner": {
-    "ip": "20.168.110.22",
-    "colo": "LAX",
+    "ip": "4.149.245.195",
+    "colo": "SEA",
     "country": "US"
   },
   "scan": {
-    "candidates": 248,
-    "tls_ok": 183,
+    "candidates": 247,
+    "tls_ok": 186,
     "colos": [
-      "LAX"
+      "ORD",
+      "SEA"
     ]
   },
   "verify": {
-    "tested": 10,
-    "alive": 4
+    "tested": 12,
+    "alive": 3
   },
   "pages_url": "https://miravyndev.github.io/lobby-warp/",
   "repo": "https://github.com/miravyndev/lobby-warp",
   "limits_note": "Cloudflare WARP is anycast: the exit is the Cloudflare data center nearest to the machine that runs this workflow. GitHub's hosted runners are in the United States, so today's exits are US colos; every label comes from the colo the probe really reached. Run the workflow from a runner in another country to publish that country. Cloudflare has no edge in Iran, so the Iran variant routes Iranian streaming domains direct instead of through an Iranian exit.",
-  "duration_s": 25.7,
+  "duration_s": 31.9,
   "published": {
-    "count": 4,
+    "count": 3,
     "countries": {
-      "US": 4
+      "US": 3
     },
     "endpoints": [
       {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.38",
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.136",
         "cc": "US",
         "country": "United States",
-        "city": "Los Angeles",
-        "colo": "LAX",
-        "ip": "188.114.96.38",
+        "city": "Seattle",
+        "colo": "SEA",
+        "ip": "188.114.96.136",
         "port": 2408,
-        "latency_ms": 34,
-        "exit_ip": "104.28.237.111",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.48",
-        "cc": "US",
-        "country": "United States",
-        "city": "Los Angeles",
-        "colo": "LAX",
-        "ip": "188.114.96.48",
-        "port": 2408,
-        "latency_ms": 38,
-        "exit_ip": "104.28.237.111",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 162.159.192.143",
-        "cc": "US",
-        "country": "United States",
-        "city": "Los Angeles",
-        "colo": "LAX",
-        "ip": "162.159.192.143",
-        "port": 2408,
-        "latency_ms": 50,
-        "exit_ip": "104.28.237.112",
+        "latency_ms": 301,
+        "exit_ip": "104.28.233.158",
         "warp": "on"
       },
       {
         "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.1",
         "cc": "US",
         "country": "United States",
-        "city": "Los Angeles",
-        "colo": "LAX",
+        "city": "Seattle",
+        "colo": "SEA",
         "ip": "188.114.96.1",
         "port": 2408,
-        "latency_ms": 469,
-        "exit_ip": "104.28.237.111",
+        "latency_ms": 395,
+        "exit_ip": "104.28.201.160",
+        "warp": "on"
+      },
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.97",
+        "cc": "US",
+        "country": "United States",
+        "city": "Seattle",
+        "colo": "SEA",
+        "ip": "188.114.96.97",
+        "port": 2408,
+        "latency_ms": 430,
+        "exit_ip": "104.28.233.158",
         "warp": "on"
       }
     ]
@@ -82,8 +71,8 @@
     "registered": true,
     "status": "on",
     "exit_ips": [
-      "104.28.237.111",
-      "104.28.237.112"
+      "104.28.201.160",
+      "104.28.233.158"
     ]
   },
   "variants": [

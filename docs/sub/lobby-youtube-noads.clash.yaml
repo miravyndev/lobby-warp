@@ -4,35 +4,13 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.38"
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.136"
     type: wireguard
-    server: 188.114.96.38
+    server: 188.114.96.136
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:8c14:3aac:f70:b73a:4171"
-    private-key: "+CgYRU9eZqvc08vkMPiAD36BxXzraOLyqi3xN9Jq+FQ="
-    public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
-    udp: true
-    mtu: 1280
-    persistent-keepalive: 25
-  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.48"
-    type: wireguard
-    server: 188.114.96.48
-    port: 2408
-    ip: "172.16.0.2"
-    ipv6: "2606:4700:110:8c14:3aac:f70:b73a:4171"
-    private-key: "+CgYRU9eZqvc08vkMPiAD36BxXzraOLyqi3xN9Jq+FQ="
-    public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
-    udp: true
-    mtu: 1280
-    persistent-keepalive: 25
-  - name: "The Lobby | لابی | 🇺🇸 US | 162.159.192.143"
-    type: wireguard
-    server: 162.159.192.143
-    port: 2408
-    ip: "172.16.0.2"
-    ipv6: "2606:4700:110:8c14:3aac:f70:b73a:4171"
-    private-key: "+CgYRU9eZqvc08vkMPiAD36BxXzraOLyqi3xN9Jq+FQ="
+    ipv6: "2606:4700:110:882a:7a22:91a3:b8ca:602e"
+    private-key: "SDAgHWNo2S5U1twWNHZan/zUpCD+Dn62ZpP1eUOMNFU="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
@@ -42,8 +20,19 @@ proxies:
     server: 188.114.96.1
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:8c14:3aac:f70:b73a:4171"
-    private-key: "+CgYRU9eZqvc08vkMPiAD36BxXzraOLyqi3xN9Jq+FQ="
+    ipv6: "2606:4700:110:882a:7a22:91a3:b8ca:602e"
+    private-key: "SDAgHWNo2S5U1twWNHZan/zUpCD+Dn62ZpP1eUOMNFU="
+    public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+    udp: true
+    mtu: 1280
+    persistent-keepalive: 25
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.97"
+    type: wireguard
+    server: 188.114.96.97
+    port: 2408
+    ip: "172.16.0.2"
+    ipv6: "2606:4700:110:882a:7a22:91a3:b8ca:602e"
+    private-key: "SDAgHWNo2S5U1twWNHZan/zUpCD+Dn62ZpP1eUOMNFU="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
@@ -53,20 +42,18 @@ proxy-groups:
     type: select
     proxies:
       - "AUTO"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.38"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.48"
-      - "The Lobby | لابی | 🇺🇸 US | 162.159.192.143"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.136"
       - "The Lobby | لابی | 🇺🇸 US | 188.114.96.1"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.97"
   - name: "AUTO"
     type: url-test
     url: "https://www.gstatic.com/generate_204"
     interval: 300
     tolerance: 50
     proxies:
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.38"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.48"
-      - "The Lobby | لابی | 🇺🇸 US | 162.159.192.143"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.136"
       - "The Lobby | لابی | 🇺🇸 US | 188.114.96.1"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.97"
 rules:
   - DOMAIN-SUFFIX,doubleclick.net,REJECT
   - DOMAIN-SUFFIX,googleadservices.com,REJECT
