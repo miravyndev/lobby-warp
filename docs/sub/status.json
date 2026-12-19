@@ -1,94 +1,34 @@
 {
   "ok": true,
-  "generated_at": "2026-12-19T20:16:20Z",
-  "generated_at_tehran": "2026-12-19 23:46",
+  "generated_at": "2026-12-19T23:08:45Z",
+  "generated_at_tehran": "2026-12-20 02:38",
   "runner": {
-    "ip": "4.150.197.85",
+    "ip": "20.83.39.100",
     "colo": "MSP",
     "country": "US"
   },
   "scan": {
     "candidates": 247,
-    "tls_ok": 178,
+    "tls_ok": 182,
     "colos": [
       "MSP",
       "ORD"
     ]
   },
   "verify": {
-    "tested": 11,
-    "alive": 8
+    "tested": 12,
+    "alive": 6
   },
   "pages_url": "https://miravyndev.github.io/lobby-warp/",
   "repo": "https://github.com/miravyndev/lobby-warp",
   "limits_note": "Cloudflare WARP is anycast: the exit is the Cloudflare data center nearest to the machine that runs this workflow. GitHub's hosted runners are in the United States, so today's exits are US colos; every label comes from the colo the probe really reached. Run the workflow from a runner in another country to publish that country. Cloudflare has no edge in Iran, so the Iran variant routes Iranian streaming domains direct instead of through an Iranian exit.",
-  "duration_s": 25.0,
+  "duration_s": 25.3,
   "published": {
-    "count": 8,
+    "count": 6,
     "countries": {
-      "US": 8
+      "US": 6
     },
     "endpoints": [
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.139",
-        "cc": "US",
-        "country": "United States",
-        "city": "Minneapolis",
-        "colo": "MSP",
-        "ip": "188.114.96.139",
-        "port": 2408,
-        "latency_ms": 35,
-        "exit_ip": "104.28.216.161",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.97.28",
-        "cc": "US",
-        "country": "United States",
-        "city": "Minneapolis",
-        "colo": "MSP",
-        "ip": "188.114.97.28",
-        "port": 2408,
-        "latency_ms": 36,
-        "exit_ip": "104.28.248.161",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.99.223",
-        "cc": "US",
-        "country": "United States",
-        "city": "Minneapolis",
-        "colo": "MSP",
-        "ip": "188.114.99.223",
-        "port": 2408,
-        "latency_ms": 41,
-        "exit_ip": "104.28.216.161",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.250",
-        "cc": "US",
-        "country": "United States",
-        "city": "Minneapolis",
-        "colo": "MSP",
-        "ip": "188.114.96.250",
-        "port": 2408,
-        "latency_ms": 43,
-        "exit_ip": "104.28.248.161",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.42",
-        "cc": "US",
-        "country": "United States",
-        "city": "Minneapolis",
-        "colo": "MSP",
-        "ip": "188.114.96.42",
-        "port": 2408,
-        "latency_ms": 421,
-        "exit_ip": "104.28.248.161",
-        "warp": "on"
-      },
       {
         "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.1",
         "cc": "US",
@@ -97,31 +37,67 @@
         "colo": "MSP",
         "ip": "188.114.96.1",
         "port": 2408,
-        "latency_ms": 520,
-        "exit_ip": "104.28.216.161",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 162.159.192.197",
-        "cc": "US",
-        "country": "United States",
-        "city": "Minneapolis",
-        "colo": "MSP",
-        "ip": "162.159.192.197",
-        "port": 2408,
-        "latency_ms": 625,
+        "latency_ms": 39,
         "exit_ip": "104.28.248.161",
         "warp": "on"
       },
       {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.84",
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.29",
         "cc": "US",
         "country": "United States",
         "city": "Minneapolis",
         "colo": "MSP",
-        "ip": "188.114.96.84",
+        "ip": "188.114.96.29",
         "port": 2408,
-        "latency_ms": 715,
+        "latency_ms": 40,
+        "exit_ip": "104.28.248.161",
+        "warp": "on"
+      },
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.99.138",
+        "cc": "US",
+        "country": "United States",
+        "city": "Minneapolis",
+        "colo": "MSP",
+        "ip": "188.114.99.138",
+        "port": 2408,
+        "latency_ms": 62,
+        "exit_ip": "104.28.216.161",
+        "warp": "on"
+      },
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.98.248",
+        "cc": "US",
+        "country": "United States",
+        "city": "Minneapolis",
+        "colo": "MSP",
+        "ip": "188.114.98.248",
+        "port": 2408,
+        "latency_ms": 424,
+        "exit_ip": "104.28.216.161",
+        "warp": "on"
+      },
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.126",
+        "cc": "US",
+        "country": "United States",
+        "city": "Minneapolis",
+        "colo": "MSP",
+        "ip": "188.114.96.126",
+        "port": 2408,
+        "latency_ms": 593,
+        "exit_ip": "104.28.248.161",
+        "warp": "on"
+      },
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.188",
+        "cc": "US",
+        "country": "United States",
+        "city": "Minneapolis",
+        "colo": "MSP",
+        "ip": "188.114.96.188",
+        "port": 2408,
+        "latency_ms": 730,
         "exit_ip": "104.28.248.161",
         "warp": "on"
       }
