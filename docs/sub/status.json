@@ -1,104 +1,81 @@
 {
   "ok": true,
-  "generated_at": "2026-12-19T23:08:45Z",
-  "generated_at_tehran": "2026-12-20 02:38",
+  "generated_at": "2026-12-20T01:55:50Z",
+  "generated_at_tehran": "2026-12-20 05:25",
   "runner": {
-    "ip": "20.83.39.100",
-    "colo": "MSP",
+    "ip": "134.33.99.232",
+    "colo": "LAX",
     "country": "US"
   },
   "scan": {
-    "candidates": 247,
-    "tls_ok": 182,
+    "candidates": 248,
+    "tls_ok": 189,
     "colos": [
-      "MSP",
-      "ORD"
+      "ATL",
+      "LAX",
+      "SJC"
     ]
   },
   "verify": {
-    "tested": 12,
-    "alive": 6
+    "tested": 14,
+    "alive": 4
   },
   "pages_url": "https://miravyndev.github.io/lobby-warp/",
   "repo": "https://github.com/miravyndev/lobby-warp",
   "limits_note": "Cloudflare WARP is anycast: the exit is the Cloudflare data center nearest to the machine that runs this workflow. GitHub's hosted runners are in the United States, so today's exits are US colos; every label comes from the colo the probe really reached. Run the workflow from a runner in another country to publish that country. Cloudflare has no edge in Iran, so the Iran variant routes Iranian streaming domains direct instead of through an Iranian exit.",
-  "duration_s": 25.3,
+  "duration_s": 31.9,
   "published": {
-    "count": 6,
+    "count": 4,
     "countries": {
-      "US": 6
+      "US": 4
     },
     "endpoints": [
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.97.53",
+        "cc": "US",
+        "country": "United States",
+        "city": "Los Angeles",
+        "colo": "LAX",
+        "ip": "188.114.97.53",
+        "port": 2408,
+        "latency_ms": 52,
+        "exit_ip": "104.28.237.111",
+        "warp": "on"
+      },
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.201",
+        "cc": "US",
+        "country": "United States",
+        "city": "Los Angeles",
+        "colo": "LAX",
+        "ip": "188.114.96.201",
+        "port": 2408,
+        "latency_ms": 54,
+        "exit_ip": "104.28.205.112",
+        "warp": "on"
+      },
       {
         "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.1",
         "cc": "US",
         "country": "United States",
-        "city": "Minneapolis",
-        "colo": "MSP",
+        "city": "Los Angeles",
+        "colo": "LAX",
         "ip": "188.114.96.1",
         "port": 2408,
-        "latency_ms": 39,
-        "exit_ip": "104.28.248.161",
+        "latency_ms": 453,
+        "exit_ip": "104.28.205.111",
         "warp": "on"
       },
       {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.29",
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.98.103",
         "cc": "US",
         "country": "United States",
-        "city": "Minneapolis",
-        "colo": "MSP",
-        "ip": "188.114.96.29",
+        "city": "Los Angeles",
+        "colo": "LAX",
+        "ip": "188.114.98.103",
         "port": 2408,
-        "latency_ms": 40,
-        "exit_ip": "104.28.248.161",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.99.138",
-        "cc": "US",
-        "country": "United States",
-        "city": "Minneapolis",
-        "colo": "MSP",
-        "ip": "188.114.99.138",
-        "port": 2408,
-        "latency_ms": 62,
-        "exit_ip": "104.28.216.161",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.98.248",
-        "cc": "US",
-        "country": "United States",
-        "city": "Minneapolis",
-        "colo": "MSP",
-        "ip": "188.114.98.248",
-        "port": 2408,
-        "latency_ms": 424,
-        "exit_ip": "104.28.216.161",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.126",
-        "cc": "US",
-        "country": "United States",
-        "city": "Minneapolis",
-        "colo": "MSP",
-        "ip": "188.114.96.126",
-        "port": 2408,
-        "latency_ms": 593,
-        "exit_ip": "104.28.248.161",
-        "warp": "on"
-      },
-      {
-        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.188",
-        "cc": "US",
-        "country": "United States",
-        "city": "Minneapolis",
-        "colo": "MSP",
-        "ip": "188.114.96.188",
-        "port": 2408,
-        "latency_ms": 730,
-        "exit_ip": "104.28.248.161",
+        "latency_ms": 453,
+        "exit_ip": "104.28.237.111",
         "warp": "on"
       }
     ]
@@ -107,8 +84,9 @@
     "registered": true,
     "status": "on",
     "exit_ips": [
-      "104.28.216.161",
-      "104.28.248.161"
+      "104.28.205.111",
+      "104.28.205.112",
+      "104.28.237.111"
     ]
   },
   "variants": [
