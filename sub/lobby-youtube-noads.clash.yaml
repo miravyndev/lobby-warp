@@ -4,24 +4,24 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.180"
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.252"
     type: wireguard
-    server: 188.114.96.180
+    server: 188.114.96.252
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:8be4:1e37:a61a:ea82:6afc"
-    private-key: "wHzDETolCaaDVeLx1aRC9GLR7cvTRG/AFnLENma7yGM="
+    ipv6: "2606:4700:110:8ad2:81b:99db:cc5e:95b5"
+    private-key: "+HiMDbpfdL8PSgUMKXVKClDk0B6wxO5IcFld+bDs53s="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
     persistent-keepalive: 25
-  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.134"
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.48"
     type: wireguard
-    server: 188.114.96.134
+    server: 188.114.96.48
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:8be4:1e37:a61a:ea82:6afc"
-    private-key: "wHzDETolCaaDVeLx1aRC9GLR7cvTRG/AFnLENma7yGM="
+    ipv6: "2606:4700:110:8ad2:81b:99db:cc5e:95b5"
+    private-key: "+HiMDbpfdL8PSgUMKXVKClDk0B6wxO5IcFld+bDs53s="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
@@ -31,8 +31,8 @@ proxies:
     server: 188.114.96.1
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:8be4:1e37:a61a:ea82:6afc"
-    private-key: "wHzDETolCaaDVeLx1aRC9GLR7cvTRG/AFnLENma7yGM="
+    ipv6: "2606:4700:110:8ad2:81b:99db:cc5e:95b5"
+    private-key: "+HiMDbpfdL8PSgUMKXVKClDk0B6wxO5IcFld+bDs53s="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
@@ -42,8 +42,8 @@ proxy-groups:
     type: select
     proxies:
       - "AUTO"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.180"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.134"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.252"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.48"
       - "The Lobby | لابی | 🇺🇸 US | 188.114.96.1"
   - name: "AUTO"
     type: url-test
@@ -51,8 +51,8 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.180"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.134"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.252"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.48"
       - "The Lobby | لابی | 🇺🇸 US | 188.114.96.1"
 rules:
   - DOMAIN-SUFFIX,doubleclick.net,REJECT

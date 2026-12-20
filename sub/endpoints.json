@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-20T14:32:05Z",
+  "generated_at": "2026-12-20T19:19:46Z",
   "brand": "The Lobby | لابی",
   "endpoints": [
     {
-      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.180",
+      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.252",
       "cc": "US",
       "country": "United States",
-      "city": "Dulles",
-      "colo": "IAD",
-      "ip": "188.114.96.180",
+      "city": "Los Angeles",
+      "colo": "LAX",
+      "ip": "188.114.96.252",
       "port": 2408,
-      "latency_ms": 444,
-      "exit_ip": "104.28.196.77",
+      "latency_ms": 35,
+      "exit_ip": "104.28.205.111",
       "warp": "on"
     },
     {
-      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.134",
+      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.48",
       "cc": "US",
       "country": "United States",
-      "city": "Dulles",
-      "colo": "IAD",
-      "ip": "188.114.96.134",
+      "city": "Los Angeles",
+      "colo": "LAX",
+      "ip": "188.114.96.48",
       "port": 2408,
-      "latency_ms": 525,
-      "exit_ip": "104.28.196.78",
+      "latency_ms": 38,
+      "exit_ip": "104.28.237.111",
       "warp": "on"
     },
     {
       "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.1",
       "cc": "US",
       "country": "United States",
-      "city": "Dulles",
-      "colo": "IAD",
+      "city": "Los Angeles",
+      "colo": "LAX",
       "ip": "188.114.96.1",
       "port": 2408,
-      "latency_ms": 692,
-      "exit_ip": "104.28.228.77",
+      "latency_ms": 473,
+      "exit_ip": "104.28.237.112",
       "warp": "on"
     }
   ]
