@@ -4,13 +4,35 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.153"
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.180"
     type: wireguard
-    server: 188.114.96.153
+    server: 188.114.96.180
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:85d7:4fbb:b7b7:a7d6:c0f9"
-    private-key: "MHiIIturIdBSXjHUM8e8WncZynNCu/kHOAdHzYOpf2A="
+    ipv6: "2606:4700:110:8be4:1e37:a61a:ea82:6afc"
+    private-key: "wHzDETolCaaDVeLx1aRC9GLR7cvTRG/AFnLENma7yGM="
+    public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+    udp: true
+    mtu: 1280
+    persistent-keepalive: 25
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.134"
+    type: wireguard
+    server: 188.114.96.134
+    port: 2408
+    ip: "172.16.0.2"
+    ipv6: "2606:4700:110:8be4:1e37:a61a:ea82:6afc"
+    private-key: "wHzDETolCaaDVeLx1aRC9GLR7cvTRG/AFnLENma7yGM="
+    public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+    udp: true
+    mtu: 1280
+    persistent-keepalive: 25
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.1"
+    type: wireguard
+    server: 188.114.96.1
+    port: 2408
+    ip: "172.16.0.2"
+    ipv6: "2606:4700:110:8be4:1e37:a61a:ea82:6afc"
+    private-key: "wHzDETolCaaDVeLx1aRC9GLR7cvTRG/AFnLENma7yGM="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
@@ -20,14 +42,18 @@ proxy-groups:
     type: select
     proxies:
       - "AUTO"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.153"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.180"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.134"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.1"
   - name: "AUTO"
     type: url-test
     url: "https://www.gstatic.com/generate_204"
     interval: 300
     tolerance: 50
     proxies:
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.153"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.180"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.134"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.1"
 rules:
   - DOMAIN-SUFFIX,filimo.com,DIRECT
   - DOMAIN-SUFFIX,filimo.ir,DIRECT

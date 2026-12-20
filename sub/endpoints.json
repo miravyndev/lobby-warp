@@ -1,17 +1,41 @@
 {
-  "generated_at": "2026-12-20T08:09:54Z",
+  "generated_at": "2026-12-20T14:32:05Z",
   "brand": "The Lobby | لابی",
   "endpoints": [
     {
-      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.153",
+      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.180",
       "cc": "US",
       "country": "United States",
       "city": "Dulles",
       "colo": "IAD",
-      "ip": "188.114.96.153",
+      "ip": "188.114.96.180",
       "port": 2408,
-      "latency_ms": 464,
+      "latency_ms": 444,
       "exit_ip": "104.28.196.77",
+      "warp": "on"
+    },
+    {
+      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.134",
+      "cc": "US",
+      "country": "United States",
+      "city": "Dulles",
+      "colo": "IAD",
+      "ip": "188.114.96.134",
+      "port": 2408,
+      "latency_ms": 525,
+      "exit_ip": "104.28.196.78",
+      "warp": "on"
+    },
+    {
+      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.1",
+      "cc": "US",
+      "country": "United States",
+      "city": "Dulles",
+      "colo": "IAD",
+      "ip": "188.114.96.1",
+      "port": 2408,
+      "latency_ms": 692,
+      "exit_ip": "104.28.228.77",
       "warp": "on"
     }
   ]
