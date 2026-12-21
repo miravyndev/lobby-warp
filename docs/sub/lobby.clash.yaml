@@ -4,90 +4,79 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.98.249"
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.98.17"
     type: wireguard
-    server: 188.114.98.249
+    server: 188.114.98.17
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:832f:d65a:5b71:a8a5:a50b"
-    private-key: "qIBehVr7VCmoDSVWkNHeekUus/MOiU0JWc86QUWo6Xs="
+    ipv6: "2606:4700:110:8f7e:2b50:f812:5e6:2cbf"
+    private-key: "6KkJV3VgvJ44hlIMT/Eh1/clhOCfpUuJFPVX9BJLhUk="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
     persistent-keepalive: 25
-  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.99.177"
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.97.2"
     type: wireguard
-    server: 188.114.99.177
+    server: 188.114.97.2
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:832f:d65a:5b71:a8a5:a50b"
-    private-key: "qIBehVr7VCmoDSVWkNHeekUus/MOiU0JWc86QUWo6Xs="
+    ipv6: "2606:4700:110:8f7e:2b50:f812:5e6:2cbf"
+    private-key: "6KkJV3VgvJ44hlIMT/Eh1/clhOCfpUuJFPVX9BJLhUk="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
     persistent-keepalive: 25
-  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.99.232"
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.222"
     type: wireguard
-    server: 188.114.99.232
+    server: 188.114.96.222
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:832f:d65a:5b71:a8a5:a50b"
-    private-key: "qIBehVr7VCmoDSVWkNHeekUus/MOiU0JWc86QUWo6Xs="
+    ipv6: "2606:4700:110:8f7e:2b50:f812:5e6:2cbf"
+    private-key: "6KkJV3VgvJ44hlIMT/Eh1/clhOCfpUuJFPVX9BJLhUk="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
     persistent-keepalive: 25
-  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.99.11"
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.98.32"
     type: wireguard
-    server: 188.114.99.11
+    server: 188.114.98.32
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:832f:d65a:5b71:a8a5:a50b"
-    private-key: "qIBehVr7VCmoDSVWkNHeekUus/MOiU0JWc86QUWo6Xs="
+    ipv6: "2606:4700:110:8f7e:2b50:f812:5e6:2cbf"
+    private-key: "6KkJV3VgvJ44hlIMT/Eh1/clhOCfpUuJFPVX9BJLhUk="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
     persistent-keepalive: 25
-  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.98.216"
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.29"
     type: wireguard
-    server: 188.114.98.216
+    server: 188.114.96.29
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:832f:d65a:5b71:a8a5:a50b"
-    private-key: "qIBehVr7VCmoDSVWkNHeekUus/MOiU0JWc86QUWo6Xs="
+    ipv6: "2606:4700:110:8f7e:2b50:f812:5e6:2cbf"
+    private-key: "6KkJV3VgvJ44hlIMT/Eh1/clhOCfpUuJFPVX9BJLhUk="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
     persistent-keepalive: 25
-  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.97.44"
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.98.107"
     type: wireguard
-    server: 188.114.97.44
+    server: 188.114.98.107
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:832f:d65a:5b71:a8a5:a50b"
-    private-key: "qIBehVr7VCmoDSVWkNHeekUus/MOiU0JWc86QUWo6Xs="
+    ipv6: "2606:4700:110:8f7e:2b50:f812:5e6:2cbf"
+    private-key: "6KkJV3VgvJ44hlIMT/Eh1/clhOCfpUuJFPVX9BJLhUk="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
     persistent-keepalive: 25
-  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.28"
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.97.233"
     type: wireguard
-    server: 188.114.96.28
+    server: 188.114.97.233
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:832f:d65a:5b71:a8a5:a50b"
-    private-key: "qIBehVr7VCmoDSVWkNHeekUus/MOiU0JWc86QUWo6Xs="
-    public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
-    udp: true
-    mtu: 1280
-    persistent-keepalive: 25
-  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.99.48"
-    type: wireguard
-    server: 188.114.99.48
-    port: 2408
-    ip: "172.16.0.2"
-    ipv6: "2606:4700:110:832f:d65a:5b71:a8a5:a50b"
-    private-key: "qIBehVr7VCmoDSVWkNHeekUus/MOiU0JWc86QUWo6Xs="
+    ipv6: "2606:4700:110:8f7e:2b50:f812:5e6:2cbf"
+    private-key: "6KkJV3VgvJ44hlIMT/Eh1/clhOCfpUuJFPVX9BJLhUk="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
@@ -97,19 +86,19 @@ proxies:
     server: 188.114.96.1
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:832f:d65a:5b71:a8a5:a50b"
-    private-key: "qIBehVr7VCmoDSVWkNHeekUus/MOiU0JWc86QUWo6Xs="
+    ipv6: "2606:4700:110:8f7e:2b50:f812:5e6:2cbf"
+    private-key: "6KkJV3VgvJ44hlIMT/Eh1/clhOCfpUuJFPVX9BJLhUk="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
     persistent-keepalive: 25
-  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.97.208"
+  - name: "The Lobby | لابی | 🇺🇸 US | 188.114.96.157"
     type: wireguard
-    server: 188.114.97.208
+    server: 188.114.96.157
     port: 2408
     ip: "172.16.0.2"
-    ipv6: "2606:4700:110:832f:d65a:5b71:a8a5:a50b"
-    private-key: "qIBehVr7VCmoDSVWkNHeekUus/MOiU0JWc86QUWo6Xs="
+    ipv6: "2606:4700:110:8f7e:2b50:f812:5e6:2cbf"
+    private-key: "6KkJV3VgvJ44hlIMT/Eh1/clhOCfpUuJFPVX9BJLhUk="
     public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
     udp: true
     mtu: 1280
@@ -119,31 +108,29 @@ proxy-groups:
     type: select
     proxies:
       - "AUTO"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.98.249"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.99.177"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.99.232"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.99.11"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.98.216"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.97.44"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.28"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.99.48"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.98.17"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.97.2"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.222"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.98.32"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.29"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.98.107"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.97.233"
       - "The Lobby | لابی | 🇺🇸 US | 188.114.96.1"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.97.208"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.157"
   - name: "AUTO"
     type: url-test
     url: "https://www.gstatic.com/generate_204"
     interval: 300
     tolerance: 50
     proxies:
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.98.249"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.99.177"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.99.232"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.99.11"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.98.216"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.97.44"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.28"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.99.48"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.98.17"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.97.2"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.222"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.98.32"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.29"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.98.107"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.97.233"
       - "The Lobby | لابی | 🇺🇸 US | 188.114.96.1"
-      - "The Lobby | لابی | 🇺🇸 US | 188.114.97.208"
+      - "The Lobby | لابی | 🇺🇸 US | 188.114.96.157"
 rules:
   - MATCH,PROXY
