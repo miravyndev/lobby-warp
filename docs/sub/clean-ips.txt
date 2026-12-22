@@ -1,21 +1,10 @@
 # The Lobby | لابی — clean Cloudflare edge IPs seen by this scan.
 # These answered TLS (SNI cloudflare.com) and /cdn-cgi/trace.
 # Format: ip:2408  # flag CC city colo tls latency
-190.93.246.250:2408  # 🇺🇸 US Dulles IAD TLSv1.3 24ms
-103.31.4.178:2408  # 🇺🇸 US Dulles IAD TLSv1.3 24ms
-190.93.247.189:2408  # 🇺🇸 US Dulles IAD TLSv1.3 25ms
-104.25.120.35:2408  # 🇺🇸 US Dulles IAD TLSv1.3 29ms
-104.16.51.173:2408  # 🇺🇸 US Dulles IAD TLSv1.3 31ms
-173.245.49.25:2408  # 🇺🇸 US Dulles IAD TLSv1.3 31ms
-104.27.46.124:2408  # 🇺🇸 US Newark EWR TLSv1.3 46ms
-188.114.96.29:2408  # 🇺🇸 US Newark EWR TLSv1.3 51ms
-104.21.59.206:2408  # 🇺🇸 US Newark EWR TLSv1.3 51ms
-188.114.98.17:2408  # 🇺🇸 US Newark EWR TLSv1.3 55ms
-188.114.98.32:2408  # 🇺🇸 US Newark EWR TLSv1.3 56ms
-188.114.96.222:2408  # 🇺🇸 US Newark EWR TLSv1.3 59ms
-104.21.70.85:2408  # 🇺🇸 US Atlanta ATL TLSv1.3 59ms
-188.114.99.192:2408  # 🇺🇸 US Atlanta ATL TLSv1.3 68ms
-188.114.96.251:2408  # 🇺🇸 US Atlanta ATL TLSv1.3 69ms
-188.114.98.180:2408  # 🇺🇸 US Atlanta ATL TLSv1.3 71ms
-188.114.99.207:2408  # 🇺🇸 US Atlanta ATL TLSv1.3 72ms
-188.114.96.65:2408  # 🇺🇸 US Atlanta ATL TLSv1.3 73ms
+188.114.96.110:2408  # 🇺🇸 US Seattle SEA TLSv1.3 24ms
+188.114.96.91:2408  # 🇺🇸 US Seattle SEA TLSv1.3 24ms
+104.24.206.157:2408  # 🇺🇸 US Seattle SEA TLSv1.3 24ms
+188.114.96.1:2408  # 🇺🇸 US Seattle SEA TLSv1.3 25ms
+188.114.96.76:2408  # 🇺🇸 US Seattle SEA TLSv1.3 25ms
+141.101.114.40:2408  # 🇺🇸 US Seattle SEA TLSv1.3 25ms
+103.31.4.97:2408  # 🇺🇸 US Chicago ORD TLSv1.3 147ms
