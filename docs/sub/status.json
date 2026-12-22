@@ -1,36 +1,181 @@
 {
-  "ok": false,
-  "error": "no endpoint passed the tunnel probe",
-  "generated_at": "2026-12-22T11:36:52Z",
-  "generated_at_tehran": "2026-12-22 15:06",
+  "ok": true,
+  "generated_at": "2026-12-22T19:19:41Z",
+  "generated_at_tehran": "2026-12-22 22:49",
   "runner": {
-    "ip": "74.235.87.213",
-    "colo": "IAD",
+    "ip": "3.42.157.135",
+    "colo": "PDX",
     "country": "US"
   },
   "scan": {
     "candidates": 248,
-    "tls_ok": 191,
+    "tls_ok": 186,
     "colos": [
-      "IAD"
+      "PDX",
+      "SEA",
+      "SLC"
     ]
   },
   "verify": {
-    "tested": 10,
-    "alive": 0
+    "tested": 18,
+    "alive": 8
   },
   "pages_url": "https://miravyndev.github.io/lobby-warp/",
   "repo": "https://github.com/miravyndev/lobby-warp",
   "limits_note": "Cloudflare WARP is anycast: the exit is the Cloudflare data center nearest to the machine that runs this workflow. GitHub's hosted runners are in the United States, so today's exits are US colos; every label comes from the colo the probe really reached. Run the workflow from a runner in another country to publish that country. Cloudflare has no edge in Iran, so the Iran variant routes Iranian streaming domains direct instead of through an Iranian exit.",
-  "duration_s": 24.3,
+  "duration_s": 31.7,
   "published": {
-    "count": 0,
-    "countries": {},
-    "endpoints": []
+    "count": 8,
+    "countries": {
+      "US": 8
+    },
+    "endpoints": [
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.138",
+        "cc": "US",
+        "country": "United States",
+        "city": "Portland",
+        "colo": "PDX",
+        "ip": "188.114.96.138",
+        "port": 2408,
+        "latency_ms": 16,
+        "exit_ip": "104.28.233.155",
+        "warp": "on"
+      },
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.241",
+        "cc": "US",
+        "country": "United States",
+        "city": "Portland",
+        "colo": "PDX",
+        "ip": "188.114.96.241",
+        "port": 2408,
+        "latency_ms": 17,
+        "exit_ip": "104.28.201.155",
+        "warp": "on"
+      },
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.98.210",
+        "cc": "US",
+        "country": "United States",
+        "city": "Portland",
+        "colo": "PDX",
+        "ip": "188.114.98.210",
+        "port": 2408,
+        "latency_ms": 17,
+        "exit_ip": "104.28.201.156",
+        "warp": "on"
+      },
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.192",
+        "cc": "US",
+        "country": "United States",
+        "city": "Portland",
+        "colo": "PDX",
+        "ip": "188.114.96.192",
+        "port": 2408,
+        "latency_ms": 18,
+        "exit_ip": "104.28.233.155",
+        "warp": "on"
+      },
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.1",
+        "cc": "US",
+        "country": "United States",
+        "city": "Portland",
+        "colo": "PDX",
+        "ip": "188.114.96.1",
+        "port": 2408,
+        "latency_ms": 19,
+        "exit_ip": "104.28.201.158",
+        "warp": "on"
+      },
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.99.99",
+        "cc": "US",
+        "country": "United States",
+        "city": "Portland",
+        "colo": "PDX",
+        "ip": "188.114.99.99",
+        "port": 2408,
+        "latency_ms": 20,
+        "exit_ip": "104.28.201.159",
+        "warp": "on"
+      },
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.197",
+        "cc": "US",
+        "country": "United States",
+        "city": "Portland",
+        "colo": "PDX",
+        "ip": "188.114.96.197",
+        "port": 2408,
+        "latency_ms": 502,
+        "exit_ip": "104.28.201.155",
+        "warp": "on"
+      },
+      {
+        "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.33",
+        "cc": "US",
+        "country": "United States",
+        "city": "Portland",
+        "colo": "PDX",
+        "ip": "188.114.96.33",
+        "port": 2408,
+        "latency_ms": 582,
+        "exit_ip": "104.28.233.157",
+        "warp": "on"
+      }
+    ]
   },
   "warp": {
     "registered": true,
-    "status": null
+    "status": "on",
+    "exit_ips": [
+      "104.28.201.155",
+      "104.28.201.156",
+      "104.28.201.158",
+      "104.28.201.159",
+      "104.28.233.155",
+      "104.28.233.157"
+    ]
   },
-  "variants": []
+  "variants": [
+    {
+      "id": "lobby",
+      "title_fa": "ساب اصلی",
+      "title_en": "Main subscription",
+      "desc_fa": "همه اندپوینت‌های تمیز و تست‌شده، با انتخاب خودکار سریع‌ترین.",
+      "desc_en": "Every clean, tunnel-tested endpoint with automatic fastest selection.",
+      "singbox_url": "https://raw.githubusercontent.com/miravyndev/lobby-warp/main/sub/lobby.singbox.json",
+      "clash_url": "https://raw.githubusercontent.com/miravyndev/lobby-warp/main/sub/lobby.clash.yaml"
+    },
+    {
+      "id": "lobby-ir-stream",
+      "title_fa": "پخش ایرانی مستقیم",
+      "title_en": "Iran streaming direct",
+      "desc_fa": "فیلیمو، نماوا و گپ‌فیلم مستقیم از اینترنت خودتان؛ بقیه ترافیک از تونل.",
+      "desc_en": "Filimo, Namava and Gap Film stay direct; everything else goes through the tunnel.",
+      "singbox_url": "https://raw.githubusercontent.com/miravyndev/lobby-warp/main/sub/lobby-ir-stream.singbox.json",
+      "clash_url": "https://raw.githubusercontent.com/miravyndev/lobby-warp/main/sub/lobby-ir-stream.clash.yaml"
+    },
+    {
+      "id": "lobby-youtube-noads",
+      "title_fa": "یوتیوب بدون تبلیغ",
+      "title_en": "YouTube no-ads",
+      "desc_fa": "دامنه‌های تبلیغاتی گوگل و یوتیوب مسدود می‌شوند؛ تبلیغ‌های سمت سرور حذف نمی‌شوند.",
+      "desc_en": "Blocks Google/YouTube ad hosts at DNS level; server-side ads remain.",
+      "singbox_url": "https://raw.githubusercontent.com/miravyndev/lobby-warp/main/sub/lobby-youtube-noads.singbox.json",
+      "clash_url": "https://raw.githubusercontent.com/miravyndev/lobby-warp/main/sub/lobby-youtube-noads.clash.yaml"
+    },
+    {
+      "id": "lobby-max",
+      "title_fa": "ترکیبی (ایران + بدون تبلیغ)",
+      "title_en": "Max (Iran direct + no-ads)",
+      "desc_fa": "هر دو قابلیت با هم در یک سابکریپشن.",
+      "desc_en": "Both rule sets combined in one subscription.",
+      "singbox_url": "https://raw.githubusercontent.com/miravyndev/lobby-warp/main/sub/lobby-max.singbox.json",
+      "clash_url": "https://raw.githubusercontent.com/miravyndev/lobby-warp/main/sub/lobby-max.clash.yaml"
+    }
+  ]
 }
