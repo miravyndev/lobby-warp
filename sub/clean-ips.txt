@@ -1,18 +1,10 @@
 # The Lobby | لابی — clean Cloudflare edge IPs seen by this scan.
 # These answered TLS (SNI cloudflare.com) and /cdn-cgi/trace.
 # Format: ip:2408  # flag CC city colo tls latency
-188.114.96.1:2408  # 🇺🇸 US San Jose SJC TLSv1.3 15ms
-104.20.19.130:2408  # 🇺🇸 US San Jose SJC TLSv1.3 17ms
-190.93.246.60:2408  # 🇺🇸 US San Jose SJC TLSv1.3 18ms
-188.114.96.146:2408  # 🇺🇸 US San Jose SJC TLSv1.3 23ms
-188.114.96.96:2408  # 🇺🇸 US San Jose SJC TLSv1.3 24ms
-173.245.49.45:2408  # 🇺🇸 US San Jose SJC TLSv1.3 31ms
-188.114.98.1:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 49ms
-188.114.97.118:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 65ms
-188.114.99.42:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 68ms
-188.114.97.54:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 71ms
-188.114.98.242:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 81ms
-188.114.98.178:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 83ms
-172.66.210.249:2408  # 🇺🇸 US Seattle SEA TLSv1.3 67ms
-172.66.142.150:2408  # 🇺🇸 US Seattle SEA TLSv1.3 67ms
-103.31.4.9:2408  # 🇺🇸 US Chicago ORD TLSv1.3 153ms
+104.27.87.11:2408  # 🇺🇸 US Portland PDX TLSv1.3 24ms
+104.24.83.253:2408  # 🇺🇸 US Portland PDX TLSv1.3 25ms
+188.114.96.251:2408  # 🇺🇸 US Portland PDX TLSv1.3 26ms
+188.114.96.43:2408  # 🇺🇸 US Portland PDX TLSv1.3 26ms
+104.24.9.62:2408  # 🇺🇸 US Portland PDX TLSv1.3 26ms
+172.67.248.250:2408  # 🇺🇸 US Portland PDX TLSv1.3 26ms
+162.159.39.139:2408  # 🇺🇸 US Seattle SEA TLSv1.3 39ms
