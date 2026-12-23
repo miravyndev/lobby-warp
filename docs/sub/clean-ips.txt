@@ -1,15 +1,15 @@
 # The Lobby | لابی — clean Cloudflare edge IPs seen by this scan.
 # These answered TLS (SNI cloudflare.com) and /cdn-cgi/trace.
 # Format: ip:2408  # flag CC city colo tls latency
-188.114.96.1:2408  # 🇺🇸 US Dulles IAD TLSv1.3 27ms
-190.93.244.138:2408  # 🇺🇸 US Dulles IAD TLSv1.3 28ms
-188.114.96.105:2408  # 🇺🇸 US Dulles IAD TLSv1.3 29ms
-104.19.96.93:2408  # 🇺🇸 US Dulles IAD TLSv1.3 30ms
-104.25.142.34:2408  # 🇺🇸 US Dulles IAD TLSv1.3 35ms
-162.159.193.201:2408  # 🇺🇸 US Dulles IAD TLSv1.3 37ms
-172.67.241.36:2408  # 🇺🇸 US Newark EWR TLSv1.3 45ms
-188.114.96.125:2408  # 🇺🇸 US Newark EWR TLSv1.3 52ms
-188.114.96.91:2408  # 🇺🇸 US Newark EWR TLSv1.3 54ms
-188.114.96.86:2408  # 🇺🇸 US Newark EWR TLSv1.3 64ms
-188.114.99.1:2408  # 🇺🇸 US Newark EWR TLSv1.3 65ms
-188.114.99.45:2408  # 🇺🇸 US Newark EWR TLSv1.3 71ms
+104.19.140.104:2408  # 🇺🇸 US Dulles IAD TLSv1.3 18ms
+104.19.226.77:2408  # 🇺🇸 US Dulles IAD TLSv1.3 19ms
+188.114.96.16:2408  # 🇺🇸 US Dulles IAD TLSv1.3 20ms
+188.114.96.226:2408  # 🇺🇸 US Dulles IAD TLSv1.3 24ms
+104.19.25.221:2408  # 🇺🇸 US Dulles IAD TLSv1.3 38ms
+188.114.99.132:2408  # 🇺🇸 US Dulles IAD TLSv1.3 47ms
+188.114.96.1:2408  # 🇺🇸 US Newark EWR TLSv1.3 33ms
+188.114.96.239:2408  # 🇺🇸 US Newark EWR TLSv1.3 34ms
+188.114.98.28:2408  # 🇺🇸 US Newark EWR TLSv1.3 61ms
+188.114.98.211:2408  # 🇺🇸 US Newark EWR TLSv1.3 69ms
+188.114.99.104:2408  # 🇺🇸 US Newark EWR TLSv1.3 72ms
+188.114.98.102:2408  # 🇺🇸 US Newark EWR TLSv1.3 73ms
