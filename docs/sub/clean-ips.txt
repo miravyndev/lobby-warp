@@ -1,21 +1,18 @@
 # The Lobby | لابی — clean Cloudflare edge IPs seen by this scan.
 # These answered TLS (SNI cloudflare.com) and /cdn-cgi/trace.
 # Format: ip:2408  # flag CC city colo tls latency
-104.19.75.126:2408  # 🇺🇸 US Portland PDX TLSv1.3 24ms
-198.41.206.150:2408  # 🇺🇸 US Portland PDX TLSv1.3 24ms
-104.18.246.115:2408  # 🇺🇸 US Portland PDX TLSv1.3 25ms
-172.67.80.198:2408  # 🇺🇸 US Portland PDX TLSv1.3 25ms
-104.17.212.221:2408  # 🇺🇸 US Portland PDX TLSv1.3 25ms
-141.101.121.241:2408  # 🇺🇸 US Portland PDX TLSv1.3 25ms
-104.26.9.38:2408  # 🇺🇸 US Seattle SEA TLSv1.3 30ms
-104.21.84.201:2408  # 🇺🇸 US Seattle SEA TLSv1.3 31ms
-188.114.96.33:2408  # 🇺🇸 US Seattle SEA TLSv1.3 32ms
-188.114.96.197:2408  # 🇺🇸 US Seattle SEA TLSv1.3 35ms
-188.114.96.241:2408  # 🇺🇸 US Seattle SEA TLSv1.3 35ms
-188.114.96.1:2408  # 🇺🇸 US Seattle SEA TLSv1.3 36ms
-188.114.99.217:2408  # 🇺🇸 US Salt Lake City SLC TLSv1.3 101ms
-188.114.99.40:2408  # 🇺🇸 US Salt Lake City SLC TLSv1.3 102ms
-188.114.99.172:2408  # 🇺🇸 US Salt Lake City SLC TLSv1.3 103ms
-188.114.99.235:2408  # 🇺🇸 US Salt Lake City SLC TLSv1.3 103ms
-188.114.97.154:2408  # 🇺🇸 US Salt Lake City SLC TLSv1.3 104ms
-188.114.96.68:2408  # 🇺🇸 US Salt Lake City SLC TLSv1.3 105ms
+188.114.96.1:2408  # 🇺🇸 US San Jose SJC TLSv1.3 15ms
+104.20.19.130:2408  # 🇺🇸 US San Jose SJC TLSv1.3 17ms
+190.93.246.60:2408  # 🇺🇸 US San Jose SJC TLSv1.3 18ms
+188.114.96.146:2408  # 🇺🇸 US San Jose SJC TLSv1.3 23ms
+188.114.96.96:2408  # 🇺🇸 US San Jose SJC TLSv1.3 24ms
+173.245.49.45:2408  # 🇺🇸 US San Jose SJC TLSv1.3 31ms
+188.114.98.1:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 49ms
+188.114.97.118:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 65ms
+188.114.99.42:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 68ms
+188.114.97.54:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 71ms
+188.114.98.242:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 81ms
+188.114.98.178:2408  # 🇺🇸 US Los Angeles LAX TLSv1.3 83ms
+172.66.210.249:2408  # 🇺🇸 US Seattle SEA TLSv1.3 67ms
+172.66.142.150:2408  # 🇺🇸 US Seattle SEA TLSv1.3 67ms
+103.31.4.9:2408  # 🇺🇸 US Chicago ORD TLSv1.3 153ms
