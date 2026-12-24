@@ -14,16 +14,16 @@
   "endpoints": [
     {
       "type": "wireguard",
-      "tag": "The Lobby | لابی | 🇺🇸 US | 188.114.96.212",
+      "tag": "The Lobby | لابی | 🇺🇸 US | 188.114.98.108",
       "mtu": 1280,
       "address": [
         "172.16.0.2/32",
-        "2606:4700:110:83d8:8ab2:b3ac:29c:c34d/128"
+        "2606:4700:110:8e4f:5586:61f2:2a5e:62a3/128"
       ],
-      "private_key": "6BFNHPhdpwYnTeOuwbztDxcYfnMSkwtghnOqt1y2k1Y=",
+      "private_key": "cEkekR1Vdl2wPImtt+nthzV5T+lO7g3A6ZD+aZ8Uzl4=",
       "peers": [
         {
-          "address": "188.114.96.212",
+          "address": "188.114.98.108",
           "port": 2408,
           "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
           "allowed_ips": [
@@ -36,16 +36,16 @@
     },
     {
       "type": "wireguard",
-      "tag": "The Lobby | لابی | 🇺🇸 US | 188.114.96.196",
+      "tag": "The Lobby | لابی | 🇺🇸 US | 188.114.98.209",
       "mtu": 1280,
       "address": [
         "172.16.0.2/32",
-        "2606:4700:110:83d8:8ab2:b3ac:29c:c34d/128"
+        "2606:4700:110:8e4f:5586:61f2:2a5e:62a3/128"
       ],
-      "private_key": "6BFNHPhdpwYnTeOuwbztDxcYfnMSkwtghnOqt1y2k1Y=",
+      "private_key": "cEkekR1Vdl2wPImtt+nthzV5T+lO7g3A6ZD+aZ8Uzl4=",
       "peers": [
         {
-          "address": "188.114.96.196",
+          "address": "188.114.98.209",
           "port": 2408,
           "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
           "allowed_ips": [
@@ -58,16 +58,16 @@
     },
     {
       "type": "wireguard",
-      "tag": "The Lobby | لابی | 🇺🇸 US | 162.159.192.179",
+      "tag": "The Lobby | لابی | 🇺🇸 US | 162.159.195.74",
       "mtu": 1280,
       "address": [
         "172.16.0.2/32",
-        "2606:4700:110:83d8:8ab2:b3ac:29c:c34d/128"
+        "2606:4700:110:8e4f:5586:61f2:2a5e:62a3/128"
       ],
-      "private_key": "6BFNHPhdpwYnTeOuwbztDxcYfnMSkwtghnOqt1y2k1Y=",
+      "private_key": "cEkekR1Vdl2wPImtt+nthzV5T+lO7g3A6ZD+aZ8Uzl4=",
       "peers": [
         {
-          "address": "162.159.192.179",
+          "address": "162.159.195.74",
           "port": 2408,
           "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
           "allowed_ips": [
@@ -80,16 +80,16 @@
     },
     {
       "type": "wireguard",
-      "tag": "The Lobby | لابی | 🇺🇸 US | 188.114.96.84",
+      "tag": "The Lobby | لابی | 🇺🇸 US | 188.114.99.44",
       "mtu": 1280,
       "address": [
         "172.16.0.2/32",
-        "2606:4700:110:83d8:8ab2:b3ac:29c:c34d/128"
+        "2606:4700:110:8e4f:5586:61f2:2a5e:62a3/128"
       ],
-      "private_key": "6BFNHPhdpwYnTeOuwbztDxcYfnMSkwtghnOqt1y2k1Y=",
+      "private_key": "cEkekR1Vdl2wPImtt+nthzV5T+lO7g3A6ZD+aZ8Uzl4=",
       "peers": [
         {
-          "address": "188.114.96.84",
+          "address": "188.114.99.44",
           "port": 2408,
           "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
           "allowed_ips": [
@@ -102,38 +102,16 @@
     },
     {
       "type": "wireguard",
-      "tag": "The Lobby | لابی | 🇺🇸 US | 188.114.96.33",
+      "tag": "The Lobby | لابی | 🇺🇸 US | 188.114.97.188",
       "mtu": 1280,
       "address": [
         "172.16.0.2/32",
-        "2606:4700:110:83d8:8ab2:b3ac:29c:c34d/128"
+        "2606:4700:110:8e4f:5586:61f2:2a5e:62a3/128"
       ],
-      "private_key": "6BFNHPhdpwYnTeOuwbztDxcYfnMSkwtghnOqt1y2k1Y=",
+      "private_key": "cEkekR1Vdl2wPImtt+nthzV5T+lO7g3A6ZD+aZ8Uzl4=",
       "peers": [
         {
-          "address": "188.114.96.33",
-          "port": 2408,
-          "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
-          "allowed_ips": [
-            "0.0.0.0/0",
-            "::/0"
-          ],
-          "persistent_keepalive_interval": 25
-        }
-      ]
-    },
-    {
-      "type": "wireguard",
-      "tag": "The Lobby | لابی | 🇺🇸 US | 188.114.96.1",
-      "mtu": 1280,
-      "address": [
-        "172.16.0.2/32",
-        "2606:4700:110:83d8:8ab2:b3ac:29c:c34d/128"
-      ],
-      "private_key": "6BFNHPhdpwYnTeOuwbztDxcYfnMSkwtghnOqt1y2k1Y=",
-      "peers": [
-        {
-          "address": "188.114.96.1",
+          "address": "188.114.97.188",
           "port": 2408,
           "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
           "allowed_ips": [
@@ -151,12 +129,11 @@
       "tag": "PROXY",
       "outbounds": [
         "AUTO",
-        "The Lobby | لابی | 🇺🇸 US | 188.114.96.212",
-        "The Lobby | لابی | 🇺🇸 US | 188.114.96.196",
-        "The Lobby | لابی | 🇺🇸 US | 162.159.192.179",
-        "The Lobby | لابی | 🇺🇸 US | 188.114.96.84",
-        "The Lobby | لابی | 🇺🇸 US | 188.114.96.33",
-        "The Lobby | لابی | 🇺🇸 US | 188.114.96.1"
+        "The Lobby | لابی | 🇺🇸 US | 188.114.98.108",
+        "The Lobby | لابی | 🇺🇸 US | 188.114.98.209",
+        "The Lobby | لابی | 🇺🇸 US | 162.159.195.74",
+        "The Lobby | لابی | 🇺🇸 US | 188.114.99.44",
+        "The Lobby | لابی | 🇺🇸 US | 188.114.97.188"
       ],
       "default": "AUTO"
     },
@@ -164,12 +141,11 @@
       "type": "urltest",
       "tag": "AUTO",
       "outbounds": [
-        "The Lobby | لابی | 🇺🇸 US | 188.114.96.212",
-        "The Lobby | لابی | 🇺🇸 US | 188.114.96.196",
-        "The Lobby | لابی | 🇺🇸 US | 162.159.192.179",
-        "The Lobby | لابی | 🇺🇸 US | 188.114.96.84",
-        "The Lobby | لابی | 🇺🇸 US | 188.114.96.33",
-        "The Lobby | لابی | 🇺🇸 US | 188.114.96.1"
+        "The Lobby | لابی | 🇺🇸 US | 188.114.98.108",
+        "The Lobby | لابی | 🇺🇸 US | 188.114.98.209",
+        "The Lobby | لابی | 🇺🇸 US | 162.159.195.74",
+        "The Lobby | لابی | 🇺🇸 US | 188.114.99.44",
+        "The Lobby | لابی | 🇺🇸 US | 188.114.97.188"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
