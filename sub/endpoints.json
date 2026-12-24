@@ -1,65 +1,41 @@
 {
-  "generated_at": "2026-12-24T08:52:01Z",
+  "generated_at": "2026-12-24T16:30:03Z",
   "brand": "The Lobby | لابی",
   "endpoints": [
     {
-      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.98.108",
+      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.99.158",
       "cc": "US",
       "country": "United States",
       "city": "Dallas-Fort Worth",
       "colo": "DFW",
-      "ip": "188.114.98.108",
+      "ip": "188.114.99.158",
       "port": 2408,
-      "latency_ms": 38,
+      "latency_ms": 50,
       "exit_ip": "104.28.200.108",
       "warp": "on"
     },
     {
-      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.98.209",
+      "name": "The Lobby | لابی | 🇺🇸 US | 162.159.195.249",
       "cc": "US",
       "country": "United States",
       "city": "Dallas-Fort Worth",
       "colo": "DFW",
-      "ip": "188.114.98.209",
+      "ip": "162.159.195.249",
       "port": 2408,
-      "latency_ms": 48,
-      "exit_ip": "104.28.200.107",
+      "latency_ms": 51,
+      "exit_ip": "104.28.200.108",
       "warp": "on"
     },
     {
-      "name": "The Lobby | لابی | 🇺🇸 US | 162.159.195.74",
+      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.96.220",
       "cc": "US",
       "country": "United States",
       "city": "Dallas-Fort Worth",
       "colo": "DFW",
-      "ip": "162.159.195.74",
+      "ip": "188.114.96.220",
       "port": 2408,
-      "latency_ms": 66,
-      "exit_ip": "104.28.200.106",
-      "warp": "on"
-    },
-    {
-      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.99.44",
-      "cc": "US",
-      "country": "United States",
-      "city": "Dallas-Fort Worth",
-      "colo": "DFW",
-      "ip": "188.114.99.44",
-      "port": 2408,
-      "latency_ms": 352,
-      "exit_ip": "104.28.200.106",
-      "warp": "on"
-    },
-    {
-      "name": "The Lobby | لابی | 🇺🇸 US | 188.114.97.188",
-      "cc": "US",
-      "country": "United States",
-      "city": "Dallas-Fort Worth",
-      "colo": "DFW",
-      "ip": "188.114.97.188",
-      "port": 2408,
-      "latency_ms": 647,
-      "exit_ip": "104.28.232.107",
+      "latency_ms": 556,
+      "exit_ip": "104.28.200.108",
       "warp": "on"
     }
   ]
